@@ -10,23 +10,41 @@ class Main extends CI_Controller {
             "Make Dinner",
             "Feed the Dog"
         );
+
+        $this->skin->load_skin("default");
+        $this->skin->load_page("standard");
+        $this->skin->show($this);
     }
 }
 ```
 
 HTML:
 ```html
-<ul>
-    <li sl-repeat="item in todo_items">{{item}}</li>
-</ul>
+<html>
+    <head>
+        <title>My First Skin</title>
+    </head>
+    <body>
+        <ul>
+            <li sl-repeat="item in todo_items">{{item}}</li>
+        </ul>
+    </body>
+</html>
 ```
 
 Result:
 ```html
-<ul>
-    <li>Mow the Lawn</li>
-    <li>Shop</li>
-    <li>Shop</li>
-    <li>Feed the Dog</li>
-</ul>
+<html>
+    <head>
+        <title>My First Skin</title>
+    </head>
+    <body>
+        <ul>
+            <li>Mow the Lawn</li>
+            <li>Shop</li>
+            <li>Shop</li>
+            <li>Feed the Dog</li>
+        </ul>
+    </body>
+</html>
 ```
