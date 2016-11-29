@@ -1,4 +1,4 @@
-To start with simply add a skin to your application/views/themes directory where the directory name is the name of the skin and the index.php page is the skin's main html.
+To start with simply add a skin to your application/views/themes directory where the directory name is the name of the skin and the index.php page is the skin's main html. --WIP "default" theme
 
 You can load the skin you want by using this command in your controller
 ```php
