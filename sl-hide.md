@@ -3,4 +3,4 @@ The ```sl-hide``` attribute is easy to use and very powerful it removes an eleme
 <div sl-hide="$inst->function_name()"></div>
 ```
 
-this will call ```function_name()``` on your controller and if ```function_name()``` ever returns ```true``` than the div is completely removed from the DOM.
+this will call ```function_name()``` on your controller and if ```function_name()``` ever returns ```true``` than the div element is completely removed from the DOM.
