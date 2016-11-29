@@ -12,7 +12,6 @@ class Main extends CI_Controller {
         );
 
         $this->skin->load_skin("default");
-        $this->skin->load_page("standard");
         $this->skin->show($this);
     }
 }
