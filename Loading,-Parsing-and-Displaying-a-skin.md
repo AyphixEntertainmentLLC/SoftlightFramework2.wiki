@@ -3,7 +3,7 @@ To start with simply add a skin to your ```application/views/themes``` directory
 Modify the HTML by adding ```{skin_url}``` infront of any places where css/js and images are loaded for your theme. minus the beginning forward slash for instance if you had ```css/styles.css``` the new path would look like ```{skin_url}css/styles.css```
 
 You can load the skin you want by using this command in your controller
-```php
+```PHP
 $this->skin->load_skin("skin_name");
 ```
 
