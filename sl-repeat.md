@@ -110,4 +110,4 @@ Result:
 </html>
 ```
 
-This can also be used with the ```$this->db->select("*")->from("table")->get()->result();``` commands as well the same way 
+This can also be used with the ```php $this->db->select("*")->from("table")->get()->result();``` commands as well the same way 
