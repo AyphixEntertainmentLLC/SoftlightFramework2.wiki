@@ -25,7 +25,7 @@ HTML:
     </head>
     <body>
         <ul>
-            <li sl-repeat="item in todo_items">{{item}}</li>
+            <li sl-repeat="item in todo_items">{:item:}</li>
         </ul>
     </body>
 </html>
@@ -87,7 +87,7 @@ HTML:
     </head>
     <body>
         <ul>
-            <li sl-repeat="item in todo_items">{{item.name}}, {{item.time}}</li>
+            <li sl-repeat="item in todo_items">{:item.name:}, {:item.time:}</li>
         </ul>
     </body>
 </html>
